@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>Haggai Jere | Senior Software Engineer</title>
+  <title>Haggai Jere | juniour Software Engineer</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
@@ -353,9 +353,9 @@
 
 <header id="home">
   <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Haggai Jere" class="avatar">
-  <div class="badge-title"><i class="fas fa-graduation-cap"></i> B.Sc Software Engineering (Hons)</div>
+  <div class="badge-title"><i class="fas fa-graduation-cap"></i> B.S.E Software Engineering (Hons)</div>
   <h1>Haggai Jere</h1>
-  <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">Senior Software Engineer | Android & Full-Stack Architect</p>
+  <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">Junior Software Engineer | Android & Full-Stack Architect</p>
   <p style="margin-top: 12px; opacity: 0.8;">⚡ 4+ years experience | Clean code | Problem solver | Open to collaborations</p>
   <div class="btn-group">
     <a href="#projects" class="btn btn-primary"><i class="fas fa-eye"></i> Explore work</a>
@@ -410,7 +410,7 @@
     </div>
     <div class="card">
       <h4>🏅 Honors & awards</h4>
-      <p>🥇 Best Innovation Project - University of Zambia Tech Expo 2024<br>🥈 Top 3 finalist - African EduHack 2023<br>📌 Published research: "Mobile solutions in rural healthcare" (IJERT)</p>
+      <p>🥇 Best Innovation Project - University of Zambia Tech Expo 2022-2026<br>🥈 Top 3 finalist - African EduHack 2023<br>📌 Published research: "Mobile solutions in rural healthcare" (IJERT)</p>
       <a href="#" class="project-btn" style="margin-top: 10px;"><i class="fas fa-file-pdf"></i> View certificate package</a>
     </div>
   </div>
@@ -462,7 +462,7 @@
     </div>
     <div class="card">
       <i class="fas fa-map-marker-alt"></i>
-      <p>📍 Lusaka, Zambia (Remote Worldwide)</p>
+      <p>📍 Lusaka, Ndola, Zambia (Remote Worldwide)</p>
       <p><i class="fas fa-clock"></i> Working hours: Mon-Fri, flexible for clients</p>
       <button id="copyEmailBtn" class="project-btn" style="background:#2dd4bf; color:#0a0f1f;"><i class="far fa-copy"></i> Copy email</button>
     </div>
@@ -470,7 +470,7 @@
 </section>
 
 <footer>
-  <p>© 2026 Haggai Jere — B.Sc Software Engineering. Built with <i class="fas fa-heart" style="color:#facc15;"></i> for modern collaboration.</p>
+  <p>© 2026 Haggai Jere — B.S.E Software Engineering. Built with <i class="fas fa-heart" style="color:#facc15;"></i> for modern collaboration.</p>
 </footer>
 
 <script>
@@ -478,8 +478,8 @@
   function passwordProtectedDownload(fileName, password) {
     let entered = prompt("🔐 This document is protected. Enter access code:");
     if (entered === password) {
-      // Simulate download (no actual file, but keep same behavior as original)
-      alert(`✅ Access granted! Downloading "${fileName}" (Demo simulation). In real portfolio, file would start.`);
+      // Simulate download (no actual file, but keep the same behavior as the original)
+      alert(`✅ Access granted! Downloading "${fileName}" (Demo simulation). In a real portfolio, the file would start.`);
       // window.location.href = fileName;   // uncomment if real file exists
     } else {
       alert("⛔ Access denied. Incorrect code. Please contact Haggai if you need access.");
@@ -544,7 +544,7 @@
     } else if (lowerMsg.includes("android") || lowerMsg.includes("app")) {
       return "📱 I've built 5+ Android apps using Java & SQLite. I can deliver a full MVP in 2-3 weeks. Send more details!";
     } else if (lowerMsg.includes("portfolio") || lowerMsg.includes("project")) {
-      return "🚀 Check my projects above! I specialize in hospital systems, water sanitation, academic trackers. Let me know what you need.";
+      return "🚀 Check my projects above! I specialize in hospital systems, water and sanitation, and academic trackers. Let me know what you need.";
     } else if (lowerMsg.includes("available") || lowerMsg.includes("start")) {
       return "✅ I'm available immediately for full-time or freelance. Starting from next Monday, but I can discuss ASAP.";
     } else if (lowerMsg.includes("thanks") || lowerMsg.includes("thank")) {
@@ -557,10 +557,10 @@
   function handleSendMessage() {
     let text = chatInput.value.trim();
     if (text === "") return;
-    // add user message
+    // add a user message
     addMessage(`<i class="fas fa-user"></i> ${text}`, "user");
     chatInput.value = "";
-    // simulate delay of "typing"
+    // simulate delay of "typing."
     setTimeout(() => {
       const replyText = getAutoReply(text);
       addMessage(`<i class="fas fa-code"></i> Haggai: ${replyText}`, "hire");
@@ -572,7 +572,7 @@
     if (e.key === "Enter") handleSendMessage();
   });
 
-  // additional: show whatsapp link & copy email
+  // additional: show WhatsApp link & copy email
   const whatsappLinkBtn = document.getElementById("showWhatsAppLink");
   if (whatsappLinkBtn) {
     whatsappLinkBtn.addEventListener("click", (e) => {
